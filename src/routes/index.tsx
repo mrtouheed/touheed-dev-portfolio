@@ -133,7 +133,7 @@ function Portfolio() {
               Building <span className="gradient-text">Fast, Secure</span> & SEO-Optimized WordPress Websites
             </h1>
             <p className="mt-6 max-w-xl text-base text-muted-foreground sm:text-lg">
-              I'm Touheed Dev — a WordPress Developer with 4+ years helping businesses launch modern, responsive, high-converting sites with WordPress, Elementor, WooCommerce, and custom development solutions.
+              I'm Touheed  — a WordPress Developer with 4+ years helping businesses launch modern, responsive, high-converting sites with WordPress, Elementor, WooCommerce, and custom development solutions.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#projects" className="inline-flex items-center gap-2 rounded-xl gradient-bg px-6 py-3 font-semibold text-primary-foreground glow transition hover:scale-105">
