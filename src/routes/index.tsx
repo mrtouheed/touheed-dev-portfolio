@@ -18,11 +18,11 @@ export const Route = createFileRoute("/")({
 
 const nav = [
   { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Services", href: "#services" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
+  { label: "About Me", href: "#about" },
+  { label: "Skills & Tech Stack", href: "#skills" },
+  { label: "WordPress Services", href: "#services" },
+  { label: "Featured Projects", href: "#projects" },
+  { label: "Contact Me", href: "#contact" },
 ];
 
 const skills = [
@@ -405,7 +405,7 @@ function Portfolio() {
                 <span className="grid h-9 w-9 place-items-center rounded-xl gradient-bg font-bold text-primary-foreground">T</span>
                 <span className="font-display text-lg font-bold">Touheed<span className="gradient-text">.dev</span></span>
               </div>
-              <p className="mt-4 text-sm text-muted-foreground">WordPress Developer building fast, secure, and beautifully crafted websites for businesses worldwide.</p>
+              <p className="mt-4 text-sm text-muted-foreground">Professional Freelance WordPress Developer building fast, secure, SEO-optimized, and beautifully crafted websites for businesses worldwide.</p>
             </div>
             <div>
               <h4 className="font-display text-sm font-bold">Quick Links</h4>
@@ -433,9 +433,9 @@ function Portfolio() {
               </div>
             </div>
           </div>
-          <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/5 pt-6 text-xs text-muted-foreground sm:flex-row">
+          <div className="mt-12 flex flex-col items-center justify-center gap-3 border-t border-white/5 pt-6 text-xs text-muted-foreground sm:flex-row">
             <p>© 2026 Touheed Dev. All rights reserved.</p>
-            <p>Crafted with care in Lahore.</p>
+            {/* <p>Crafted with care in Lahore.</p> */}
           </div>
         </div>
       </footer>
