@@ -9,6 +9,8 @@ import heroImg from "@/assets/hero.jpg";
 import project1 from "@/assets/project-1.jpg";
 import project2 from "@/assets/project-2.jpg";
 import project3 from "@/assets/project-3.jpg";
+import project4 from "@/assets/project-4.png";
+
 
 export const Route = createFileRoute("/")({
   component: Portfolio,
@@ -35,23 +37,25 @@ const skills = [
 ];
 
 const services = [
-  { icon: Code2, title: "WordPress Website Development", desc: "Custom, responsive WordPress websites built for performance, scalability, and conversions." },
-  { icon: ShoppingCart, title: "WooCommerce Development", desc: "Full-featured online stores with secure checkout, payment gateways, and product management." },
-  { icon: Palette, title: "Custom Theme Customization", desc: "Tailor any theme to match your brand — Elementor, WPBakery, Semplice, or from scratch." },
-  { icon: Puzzle, title: "Plugin Customization", desc: "Extend and modify plugins to unlock features specific to your business workflow." },
-  { icon: Zap, title: "Speed Optimization", desc: "Boost Core Web Vitals with caching, image optimization, and lean, efficient code." },
-  { icon: ShieldCheck, title: "Security & Malware Removal", desc: "Harden your site, clean infections, and set up ongoing protection against threats." },
+  { icon: Code2, title: "Custom WordPress Website Development", desc: "Scalable, fully responsive WordPress websites built for high conversions, fast loading times, and intuitive content management." },
+  { icon: ShoppingCart, title: "WooCommerce E-Commerce Solutions", desc: "End-to-end online store builds featuring secure payment gateways, seamless checkout flows, custom product filtering, and stock management." },
+  { icon: Palette, title: "Custom Theme Customization & Development", desc: "Tailored theme modification using Elementor, WPBakery, or Semplice—delivering unique visual designs aligned with your brand identity." },
+  { icon: Puzzle, title: "Plugin Development & Customization", desc: "Extend core site functionality and streamline business workflows with custom PHP plugin tweaks, integrations, and API connections." },
+  { icon: Zap, title: "Speed & Core Web Vitals Optimization", desc: "Performance auditing, lean code refactoring, caching configuration, and media optimization to achieve 90+ Google PageSpeed scores." },
+  { icon: ShieldCheck, title: "WordPress Security Hardening & Malware Cleanup", desc: "Emergency hacked site recovery, database sanitation, backdoor removal, and ongoing firewall protection against cyber threats." },
 ];
 
 const projects = [
-  { img: project1, title: "Luxury Car Rental Website", tag: "WordPress + Elementor", desc: "High-end booking experience with real-time availability and premium visuals." },
-  { img: project2, title: "eCommerce Fashion Store", tag: "WooCommerce", desc: "Full-stack fashion store with custom checkout, wishlist, and product filtering." },
-  { img: project3, title: "Corporate Business Website", tag: "Custom Theme", desc: "Enterprise-grade corporate site with CMS, dashboards, and lead generation flows." },
+  { img: project1, title: "Luxury Car Rental Website (WordPress + Elementor)", tag: "WordPress + Elementor", desc: "High-end rental booking engine, real-time vehicle availability calendar, and luxury UI design." },
+  { img: project2, title: "E-Commerce Fashion Store (WooCommerce)", tag: "WooCommerce", desc: "Custom multi-step checkout, personalized wishlists, AJAX product filters, and payment gateway integration." },
+  { img: project3, title: "3. Corporate Business Portal (Custom Theme)", tag: "Custom Theme", desc: "Enterprise-grade CMS architecture, custom admin dashboards, and automated lead generation workflows." },
+  { img: project4, title: "Instagram Reel Downloader", tag: "PHP + Bootstrap", desc: "Responsive web application for downloading Instagram Reels in HD quality with a clean UI, fast performance, and secure processing." },
 ];
 
 const experience = [
-  { year: "2022 – Present", role: "Senior WordPress Developer", org: "Freelance", desc: "Delivering premium WordPress, WooCommerce, and custom development projects for global clients." },
-  { year: "2020 – 2022", role: "WordPress Developer", org: "Agency", desc: "Built and maintained 60+ client websites with focus on speed, SEO, and security hardening." },
+  { year: "2023 – Present", role: "Wordpress Developer", org: "( Techno Fortress )", desc: "As a Senior WordPress Developer at Techno Fortress, I engineer custom WordPress themes and bespoke plugins using PHP, MySQL, and modern WordPress hooks. I focus on modern frontend architecture, building fast, fully responsive, and mobile-friendly websites with HTML5, CSS3, Tailwind CSS, Bootstrap, and JavaScript. Additionally, I optimize client sites for speed and Core Web Vitals using clean, efficient code and lightweight CSS frameworks." },
+  { year: "2021 – 2023", role: "WordPress & WooCommerce Developer", org: "( Ad Solutions )", desc: "As a WordPress & WooCommerce Developer at Ad Solutions, I managed end-to-end e-commerce store setups, custom product layouts, checkout optimization, and secure payment gateway integrations. I built pixel-perfect, cross-browser compatible websites using Tailwind CSS, Bootstrap, CSS Flexbox, and JavaScript. Additionally, I refactored legacy frontend code to enhance UI/UX, boost maintainability, and ensure SEO-friendly site structures." },
+  { year: "2020 – 2021", role: "Joiner WordPress Developer", org: "( Tech Solutions )", desc: "As a Junior WordPress Developer at Tech Solutions, I specialized in theme customization, visual UI tweaks, and responsive layouts using HTML, CSS Flexbox, and popular WordPress page builders. I provided ongoing website maintenance, bug fixes, content management, and cross-device testing to ensure seamless performance and optimal user experience across all devices." },
 ];
 
 const testimonials = [
@@ -63,9 +67,30 @@ const testimonials = [
 const stats = [
   { value: "4+", label: "Years Experience" },
   { value: "100+", label: "Projects Completed" },
-  { value: "50+", label: "Happy Clients" },
+  { value: "25+", label: "Happy Clients" },
   { value: "99%", label: "Client Satisfaction" },
 ];
+
+const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  e.preventDefault();
+
+  const formData = new FormData(e.currentTarget);
+
+  const name = formData.get("name");
+  const email = formData.get("email");
+  const subject = formData.get("subject");
+  const message = formData.get("message");
+
+  const text = `Name: ${name}
+Email: ${email}
+Subject: ${subject}
+Message: ${message}`;
+
+  window.open(
+    `https://wa.me/923170772520?text=${encodeURIComponent(text)}`,
+    "_blank"
+  );
+};
 
 function Portfolio() {
   const [progress, setProgress] = useState(0);
@@ -127,14 +152,13 @@ function Portfolio() {
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 lg:grid-cols-2">
           <div className="animate-fade-in">
             <div className="glass mb-6 inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs">
-              <Sparkles className="h-3.5 w-3.5 text-accent" /> Available for freelance projects
+              <Sparkles className="h-3.5 w-3.5 text-accent" /> Available for Freelance Projects
             </div>
-            <h1 className="text-4xl font-extrabold leading-[1.05] sm:text-5xl lg:text-6xl">
-              Building <span className="gradient-text">Fast, Secure</span> & SEO-Optimized WordPress Websites
+            <h1 className="text-4xl font-extrabold leading-[1.05] sm:text-5xl lg:text-6xl" style={{ fontSize: "" }}>
+             Building <span className="gradient-text">Fast, Secure</span> & SEO-Optimized WordPress Websites
             </h1>
             <p className="mt-6 max-w-xl text-base text-muted-foreground sm:text-lg">
-              I'm Touheed Dev — a WordPress Developer with 4+ years helping businesses launch modern, responsive, high-converting sites with WordPress, Elementor, WooCommerce, and custom development solutions.
-            </p>
+              Hi, I'm Touheed Dev — a Senior WordPress Developer with 4+ years of hands-on experience helping businesses launch modern, fully responsive, and high-performing websites. Specializing in Elementor, custom PHP, WooCommerce stores, and speed optimization, I turn complex technical challenges into seamless digital experiences.            </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#projects" className="inline-flex items-center gap-2 rounded-xl gradient-bg px-6 py-3 font-semibold text-primary-foreground glow transition hover:scale-105">
                 View Projects <ArrowRight className="h-4 w-4" />
@@ -170,11 +194,11 @@ function Portfolio() {
             <div className="relative">
               <div className="absolute -inset-4 rounded-3xl gradient-bg opacity-20 blur-2xl" />
               <div className="glass relative rounded-3xl p-8">
-                <div className="grid h-20 w-20 place-items-center rounded-2xl gradient-bg text-3xl font-black text-primary-foreground">MT</div>
-                <h3 className="mt-6 font-display text-2xl font-bold">Touheed Dev</h3>
+                {/* <div className="grid h-20 w-20 place-items-center rounded-2xl gradient-bg text-3xl font-black text-primary-foreground">TD</div> */}
+                <h3 className="mt-6 font-display text-2xl font-bold">Services</h3>
                 <p className="text-sm text-muted-foreground">Senior WordPress Developer</p>
                 <div className="mt-6 space-y-3 text-sm">
-                  {["Elementor & WPBakery Expert","WooCommerce Specialist","Speed & SEO Optimization","Security & Malware Removal"].map((t) => (
+                  {["WordPress Website Development","Custom WordPress Development","Elementor Website Design","WooCommerce Store Development","Technical SEO & On-Page SEO","Website Speed Optimization","Website Maintenance & Security","Landing Page Design","Bug Fixes & Performance Optimization"].map((t) => (
                     <div key={t} className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-accent" /> {t}</div>
                   ))}
                 </div>
@@ -183,13 +207,13 @@ function Portfolio() {
           </div>
           <div className="lg:col-span-3">
             <div className="text-xs font-semibold uppercase tracking-widest text-accent">About Me</div>
-            <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl">Crafting WordPress experiences that <span className="gradient-text">perform</span>.</h2>
+            <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl">Crafting High-Performance WordPress Solutions  <span className="gradient-text">That Drive Results</span></h2>
             <p className="mt-6 text-muted-foreground">
-              I'm an experienced WordPress Developer with 4+ years of expertise in building responsive, user-friendly, and high-performance websites. My work spans both frontend and backend — from pixel-perfect Elementor builds to custom PHP development, WooCommerce stores, and deep performance tuning.
+              I am a results-driven WordPress Developer with over 4 years of expertise in full-stack site development, theme customization, and technical site maintenance. My workflow bridges pixel-perfect frontend design (Elementor, WPBakery, Semplice) with robust backend PHP/MySQL development.    
             </p>
             <p className="mt-4 text-muted-foreground">
-              I specialize in speed optimization, on-page SEO, security hardening, and malware removal. Whether you need a brand-new site, a WooCommerce store, or rescue from a hacked WordPress install, I deliver clean, maintainable solutions that grow with your business.
-            </p>
+              Beyond design, I focus heavily on technical SEO, Google Core Web Vitals, speed optimization, and security hardening. Whether you need an enterprise WooCommerce store built from scratch or urgent malware cleanup for a hacked WordPress site, I deliver clean, secure, and maintainable code built to scale.     
+             </p>
           </div>
         </div>
       </section>
@@ -197,7 +221,7 @@ function Portfolio() {
       <section id="skills" className="section-pad">
         <div className="mx-auto max-w-7xl px-4">
           <div className="mx-auto max-w-2xl text-center">
-            <div className="text-xs font-semibold uppercase tracking-widest text-accent">Skills</div>
+            <div className="text-xs font-semibold uppercase tracking-widest text-accent">Technical Skills & Expertise</div>
             <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl">A full toolkit for <span className="gradient-text">modern WordPress</span></h2>
           </div>
           <div className="mt-14 grid grid-cols-1 gap-4 md:grid-cols-2">
@@ -219,8 +243,8 @@ function Portfolio() {
       <section id="services" className="section-pad">
         <div className="mx-auto max-w-7xl px-4">
           <div className="mx-auto max-w-2xl text-center">
-            <div className="text-xs font-semibold uppercase tracking-widest text-accent">Services</div>
-            <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl">What I can <span className="gradient-text">build for you</span></h2>
+            <div className="text-xs font-semibold uppercase tracking-widest text-accent">Services Offered</div>
+            <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl">Professional WordPress  <span className="gradient-text">Development Services</span></h2>
           </div>
           <div className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {services.map(({ icon: Icon, title, desc }) => (
@@ -241,7 +265,7 @@ function Portfolio() {
         <div className="mx-auto max-w-7xl px-4">
           <div className="mx-auto max-w-2xl text-center">
             <div className="text-xs font-semibold uppercase tracking-widest text-accent">Featured Projects</div>
-            <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl">Selected <span className="gradient-text">recent work</span></h2>
+            <h2 className="mt-3 text-3xl font-extrabold sm:text-3xl">Selected WordPress <span className="gradient-text">Projects & Case Studies</span></h2>
           </div>
           <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-3">
             {projects.map((p) => (
@@ -275,7 +299,8 @@ function Portfolio() {
                 <div className="absolute -left-[22px] top-2 h-4 w-4 rounded-full gradient-bg glow" />
                 <div className="glass rounded-2xl p-6">
                   <div className="text-xs font-semibold uppercase tracking-widest text-accent">{e.year}</div>
-                  <h3 className="mt-1 font-display text-lg font-bold">{e.role} · <span className="font-normal text-muted-foreground">{e.org}</span></h3>
+                  <h3 className="mt-1 font-display text-lg font-bold">{e.role}
+                    <span className="font-normal text-muted-foreground"> {e.org} </span></h3>
                   <p className="mt-2 text-sm text-muted-foreground">{e.desc}</p>
                 </div>
               </div>
@@ -352,17 +377,17 @@ function Portfolio() {
                 </div>
               </div>
             </div>
-            <form onSubmit={(e: FormEvent) => { e.preventDefault(); }} className="glass rounded-3xl p-7 lg:col-span-3">
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <Field label="Name" name="name" placeholder="Your name" />
-                <Field label="Email" name="email" type="email" placeholder="you@example.com" />
+              <form onSubmit={handleSubmit} className="glass rounded-3xl p-7 lg:col-span-3">
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <Field label="Name" name="name" placeholder="Your name" required />
+                <Field label="Email" name="email" type="email" placeholder="you@example.com" required />
               </div>
               <div className="mt-4">
-                <Field label="Subject" name="subject" placeholder="Project inquiry" />
+                <Field label="Subject" name="subject" placeholder="Project inquiry" required />
               </div>
               <div className="mt-4">
                 <label className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">Message</label>
-                <textarea name="message" rows={5} placeholder="Tell me about your project..." className="mt-2 w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm outline-none transition focus:border-accent" />
+                <textarea name="message" rows={5} placeholder="Tell me about your project..." className="mt-2 w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm outline-none transition focus:border-accent" required />
               </div>
               <button type="submit" className="mt-6 inline-flex items-center gap-2 rounded-xl gradient-bg px-6 py-3 font-semibold text-primary-foreground glow transition hover:scale-[1.02]">
                 Send Message <ArrowRight className="h-4 w-4" />
@@ -418,7 +443,7 @@ function Portfolio() {
   );
 }
 
-function Field({ label, name, type = "text", placeholder }: { label: string; name: string; type?: string; placeholder?: string }) {
+function Field({ label, name, type = "text", required = false, placeholder }: { label: string; name: string; type?: string; required?: boolean; placeholder?: string }) {
   return (
     <div>
       <label className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">{label}</label>
@@ -426,6 +451,7 @@ function Field({ label, name, type = "text", placeholder }: { label: string; nam
         name={name}
         type={type}
         placeholder={placeholder}
+        required={required}
         className="mt-2 w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm outline-none transition focus:border-accent"
       />
     </div>
