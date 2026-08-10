@@ -76,7 +76,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   head: () => ({
     meta: [
       { charSet: "utf-8" },
-       {  name: "robots", content: "index, follow", },
+      {    name: "google-site-verification", content: "gJD_4NZRWVB4JkLjSWv_24MYAhru7w39wshrxLSUEB0", },
+      { name: "robots", content: "index, follow", },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: " Touheed Dev | Senior WordPress & WooCommerce Developer (Freelance)" },
       { name: "description", content: " Need a fast, secure website? Touheed Dev is a Senior WordPress & WooCommerce Specialist offering custom themes, speed tuning, and security. Hire today!" },
