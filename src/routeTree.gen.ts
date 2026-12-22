@@ -10,33 +10,44 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ServicesWordpressWebsiteDevelopmentRouteImport } from './routes/services/wordpress-website-development'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServicesWordpressWebsiteDevelopmentRoute =
+  ServicesWordpressWebsiteDevelopmentRouteImport.update({
+    id: '/services/wordpress-website-development',
+    path: '/services/wordpress-website-development',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/services/wordpress-website-development': typeof ServicesWordpressWebsiteDevelopmentRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/services/wordpress-website-development': typeof ServicesWordpressWebsiteDevelopmentRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/services/wordpress-website-development': typeof ServicesWordpressWebsiteDevelopmentRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/services/wordpress-website-development'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/services/wordpress-website-development'
+  id: '__root__' | '/' | '/services/wordpress-website-development'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ServicesWordpressWebsiteDevelopmentRoute: typeof ServicesWordpressWebsiteDevelopmentRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +59,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services/wordpress-website-development': {
+      id: '/services/wordpress-website-development'
+      path: '/services/wordpress-website-development'
+      fullPath: '/services/wordpress-website-development'
+      preLoaderRoute: typeof ServicesWordpressWebsiteDevelopmentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ServicesWordpressWebsiteDevelopmentRoute:
+    ServicesWordpressWebsiteDevelopmentRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
