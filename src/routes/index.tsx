@@ -347,7 +347,7 @@ function Portfolio() {
           <div className="mt-14 grid grid-cols-1 gap-8 lg:grid-cols-5">
             <div className="space-y-4 lg:col-span-2">
               {[
-                { icon: Phone, label: "Phone", val: "+92 03170772520" },
+                { icon: Phone, label: "Phone", val: "+92 3170772520" },
                 { icon: Mail, label: "Email", val: "mehartouheed2@gmail.com" },
                 { icon: MapPin, label: "Location", val: "Gujrat, Pakistan" },
               ].map(({ icon: Icon, label, val }) => (
