@@ -32,14 +32,14 @@ const skills = [
   { name: "PHP / MySQL", level: 88 },
   { name: "HTML / CSS / JS", level: 95 },
   { name: "jQuery", level: 90 },
-  { name: "Webflow", level: 82 },
-  { name: "SEO & Speed Optimization", level: 90 },
+  { name: "Technical & On-Page SEO", level: 88 },
+  { name: "Website Speed Optimization", level: 90 },
 ];
 
 const services = [
   { icon: Code2, title: "Custom WordPress Website Development", desc: "Scalable, fully responsive WordPress websites built for high conversions, fast loading times, and intuitive content management." },
   { icon: ShoppingCart, title: "WooCommerce E-Commerce Solutions", desc: "End-to-end online store builds featuring secure payment gateways, seamless checkout flows, custom product filtering, and stock management." },
-  { icon: Palette, title: "Custom Theme Customization & Development", desc: "Tailored theme modification using Elementor, WPBakery, or Semplice—delivering unique visual designs aligned with your brand identity." },
+  { icon: Palette, title: "Custom Theme Development & Customization", desc: "Tailored theme modification using Elementor, WPBakery, or Semplice—delivering unique visual designs aligned with your brand identity." },
   { icon: Puzzle, title: "Plugin Development & Customization", desc: "Extend core site functionality and streamline business workflows with custom PHP plugin tweaks, integrations, and API connections." },
   { icon: Zap, title: "Speed & Core Web Vitals Optimization", desc: "Performance auditing, lean code refactoring, caching configuration, and media optimization to achieve 90+ Google PageSpeed scores." },
   { icon: ShieldCheck, title: "WordPress Security Hardening & Malware Cleanup", desc: "Emergency hacked site recovery, database sanitation, backdoor removal, and ongoing firewall protection against cyber threats." },
@@ -48,14 +48,14 @@ const services = [
 const projects = [
   { img: project1, title: "Luxury Car Rental Website (WordPress + Elementor)", tag: "WordPress + Elementor", desc: "High-end rental booking engine, real-time vehicle availability calendar, and luxury UI design." },
   { img: project2, title: "E-Commerce Fashion Store (WooCommerce)", tag: "WooCommerce", desc: "Custom multi-step checkout, personalized wishlists, AJAX product filters, and payment gateway integration." },
-  { img: project3, title: "3. Corporate Business Portal (Custom Theme)", tag: "Custom Theme", desc: "Enterprise-grade CMS architecture, custom admin dashboards, and automated lead generation workflows." },
+  { img: project3, title: "Corporate Business Portal (Custom Theme)", tag: "Custom Theme", desc: "Enterprise-grade CMS architecture, custom admin dashboards, and automated lead generation workflows." },
   { img: project4, title: "Instagram Reel Downloader", tag: "PHP + Bootstrap", desc: "Responsive web application for downloading Instagram Reels in HD quality with a clean UI, fast performance, and secure processing." },
 ];
 
 const experience = [
-  { year: "2023 – Present", role: "Wordpress Developer", org: "( Techno Fortress )", desc: "As a Senior WordPress Developer at Techno Fortress, I engineer custom WordPress themes and bespoke plugins using PHP, MySQL, and modern WordPress hooks. I focus on modern frontend architecture, building fast, fully responsive, and mobile-friendly websites with HTML5, CSS3, Tailwind CSS, Bootstrap, and JavaScript. Additionally, I optimize client sites for speed and Core Web Vitals using clean, efficient code and lightweight CSS frameworks." },
-  { year: "2021 – 2023", role: "WordPress & WooCommerce Developer", org: "( Ad Solutions )", desc: "As a WordPress & WooCommerce Developer at Ad Solutions, I managed end-to-end e-commerce store setups, custom product layouts, checkout optimization, and secure payment gateway integrations. I built pixel-perfect, cross-browser compatible websites using Tailwind CSS, Bootstrap, CSS Flexbox, and JavaScript. Additionally, I refactored legacy frontend code to enhance UI/UX, boost maintainability, and ensure SEO-friendly site structures." },
-  { year: "2020 – 2021", role: "Joiner WordPress Developer", org: "( Tech Solutions )", desc: "As a Junior WordPress Developer at Tech Solutions, I specialized in theme customization, visual UI tweaks, and responsive layouts using HTML, CSS Flexbox, and popular WordPress page builders. I provided ongoing website maintenance, bug fixes, content management, and cross-device testing to ensure seamless performance and optimal user experience across all devices." },
+  { year: "Jun 2023 – Present", role: "WordPress Developer", org: "Techno Fortress", desc: "Develop and maintain custom WordPress websites, themes, and plugins using PHP, MySQL, and WordPress core functionality. Build responsive, mobile-friendly interfaces with HTML, CSS, Bootstrap, Tailwind CSS, and JavaScript, and develop and optimize WooCommerce stores including product layouts and checkout. Also implement on-page and technical SEO improvements, website performance and page-speed optimization, and SEO-friendly site architecture." },
+  { year: "Jul 2021 – Jun 2023", role: "WordPress & WooCommerce Developer", org: "Adsolutions", desc: "Developed and customized WooCommerce stores with tailored product pages, shopping carts, and checkout pages, integrated payment gateways, and improved e-commerce functionality. Created responsive websites using HTML, CSS, Bootstrap, Tailwind CSS, and JavaScript, improved website structure and SEO-friendly page layouts, and handled maintenance, bug fixing, and performance improvements." },
+  { year: "Jul 2022 – Dec 2022", role: "WordPress Developer (Part-time)", org: "Tech Solutions", desc: "Customized client WordPress websites using HTML, CSS Flexbox, and page builders such as Elementor and WPBakery to enhance visual layouts and user experience. Assisted in routine site maintenance, bug fixing, content management, and updates to ensure website functionality and uptime." },
 ];
 
 const testimonials = [
@@ -158,12 +158,12 @@ function Portfolio() {
              Building <span className="gradient-text">Fast, Secure</span> & SEO-Optimized WordPress Websites
             </h1>
             <p className="mt-6 max-w-xl text-base text-muted-foreground sm:text-lg">
-              Hi, I'm Touheed Dev — a Senior WordPress Developer with 4+ years of hands-on experience helping businesses launch modern, fully responsive, and high-performing websites. Specializing in Elementor, custom PHP, WooCommerce stores, and speed optimization, I turn complex technical challenges into seamless digital experiences.            </p>
+              Hi, I'm Touheed Amjad — a WordPress Developer & SEO Expert based in Gujrat, Punjab, Pakistan, with 4+ years of hands-on experience building fast, secure, and SEO-friendly WordPress and WooCommerce websites. I specialize in Elementor, custom themes and plugins, and WooCommerce stores, with technical/on-page SEO and website speed optimization.            </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#projects" className="inline-flex items-center gap-2 rounded-xl gradient-bg px-6 py-3 font-semibold text-primary-foreground glow transition hover:scale-105">
                 View Projects <ArrowRight className="h-4 w-4" />
               </a>
-              <a href="#" className="glass inline-flex items-center gap-2 rounded-xl px-6 py-3 font-semibold transition hover:bg-white/10">
+              <a href="/Touheed-Amjad-CV.pdf" download className="glass inline-flex items-center gap-2 rounded-xl px-6 py-3 font-semibold transition hover:bg-white/10">
                 <Download className="h-4 w-4" /> Download CV
               </a>
             </div>
@@ -196,9 +196,9 @@ function Portfolio() {
               <div className="glass relative rounded-3xl p-8">
                 {/* <div className="grid h-20 w-20 place-items-center rounded-2xl gradient-bg text-3xl font-black text-primary-foreground">TD</div> */}
                 <h3 className="mt-6 font-display text-2xl font-bold">Services</h3>
-                <p className="text-sm text-muted-foreground">Senior WordPress Developer</p>
+                <p className="text-sm text-muted-foreground">Touheed Amjad — WordPress Developer & SEO Expert</p>
                 <div className="mt-6 space-y-3 text-sm">
-                  {["WordPress Website Development","Custom WordPress Development","Elementor Website Design","WooCommerce Store Development","Technical SEO & On-Page SEO","Website Speed Optimization","Website Maintenance & Security","Landing Page Design","Bug Fixes & Performance Optimization"].map((t) => (
+                  {["WordPress Website Development","WooCommerce Store Development","Elementor Website Design","Custom Themes & Plugins","Landing Page Design","Website Maintenance & Security","Bug Fixes & Performance Optimization","Technical SEO & On-Page SEO","Website Speed Optimization"].map((t) => (
                     <div key={t} className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-accent" /> {t}</div>
                   ))}
                 </div>
@@ -209,10 +209,10 @@ function Portfolio() {
             <div className="text-xs font-semibold uppercase tracking-widest text-accent">About Me</div>
             <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl">Crafting High-Performance WordPress Solutions  <span className="gradient-text">That Drive Results</span></h2>
             <p className="mt-6 text-muted-foreground">
-              I am a results-driven WordPress Developer with over 4 years of expertise in full-stack site development, theme customization, and technical site maintenance. My workflow bridges pixel-perfect frontend design (Elementor, WPBakery, Semplice) with robust backend PHP/MySQL development.    
+              I am Touheed Amjad, a WordPress Developer with 4+ years of experience in WordPress and WooCommerce development, custom themes and plugins, and technical site maintenance. My workflow bridges pixel-perfect frontend design (Elementor, WPBakery, Semplice) with robust backend PHP/MySQL development.    
             </p>
             <p className="mt-4 text-muted-foreground">
-              Beyond design, I focus heavily on technical SEO, Google Core Web Vitals, speed optimization, and security hardening. Whether you need an enterprise WooCommerce store built from scratch or urgent malware cleanup for a hacked WordPress site, I deliver clean, secure, and maintainable code built to scale.     
+              Alongside development, I work on technical and on-page SEO, Google Core Web Vitals, speed optimization, and security hardening, so the websites I build are not only fast and responsive but also ready to rank. I focus on clean code, user-focused design, and websites that support long-term business growth.     
              </p>
           </div>
         </div>
@@ -278,7 +278,7 @@ function Portfolio() {
                   <div className="text-xs font-semibold uppercase tracking-widest text-accent">{p.tag}</div>
                   <h3 className="mt-2 font-display text-xl font-bold">{p.title}</h3>
                   <p className="mt-2 text-sm text-muted-foreground">{p.desc}</p>
-                  <a href="#contact" className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent">View case study <ArrowRight className="h-4 w-4" /></a>
+                  <a href="#contact" className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent">Start a similar project <ArrowRight className="h-4 w-4" /></a>
                 </div>
               </article>
             ))}
@@ -347,17 +347,21 @@ function Portfolio() {
           <div className="mt-14 grid grid-cols-1 gap-8 lg:grid-cols-5">
             <div className="space-y-4 lg:col-span-2">
               {[
-                { icon: Phone, label: "Phone", val: "+92 3170772520" },
-                { icon: Mail, label: "Email", val: "mehartouheed2@gmail.com" },
-                { icon: MapPin, label: "Location", val: "Gujrat, Pakistan" },
-              ].map(({ icon: Icon, label, val }) => (
+                { icon: Phone, label: "Phone", val: "+92 317 0772520", href: "tel:+923170772520" },
+                { icon: Mail, label: "Email", val: "mehartouheed2@gmail.com", href: "mailto:mehartouheed2@gmail.com" },
+                { icon: MapPin, label: "Location", val: "Gujrat, Punjab, Pakistan", href: undefined },
+              ].map(({ icon: Icon, label, val, href }) => (
                 <div key={label} className="glass flex items-center gap-4 rounded-2xl p-5">
                   <div className="grid h-11 w-11 shrink-0 place-items-center rounded-xl gradient-bg text-primary-foreground">
                     <Icon className="h-5 w-5" />
                   </div>
                   <div className="min-w-0">
                     <div className="text-xs uppercase tracking-widest text-muted-foreground">{label}</div>
-                    <div className="truncate font-semibold">{val}</div>
+                    {href ? (
+                      <a href={href} className="block truncate font-semibold hover:text-accent">{val}</a>
+                    ) : (
+                      <div className="truncate font-semibold">{val}</div>
+                    )}
                   </div>
                 </div>
               ))}
@@ -405,7 +409,7 @@ function Portfolio() {
                 <span className="grid h-9 w-9 place-items-center rounded-xl gradient-bg font-bold text-primary-foreground">T</span>
                 <span className="font-display text-lg font-bold">Touheed<span className="gradient-text">.dev</span></span>
               </div>
-              <p className="mt-4 text-sm text-muted-foreground">Professional Freelance WordPress Developer building fast, secure, SEO-optimized, and beautifully crafted websites for businesses worldwide.</p>
+              <p className="mt-4 text-sm text-muted-foreground">Touheed Amjad — WordPress Developer & SEO Expert building fast, secure, and SEO-friendly WordPress and WooCommerce websites for businesses worldwide.</p>
             </div>
             <div>
               <h4 className="font-display text-sm font-bold">Quick Links</h4>
@@ -422,9 +426,9 @@ function Portfolio() {
             <div>
               <h4 className="font-display text-sm font-bold">Contact</h4>
               <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
-                <li className="flex items-center gap-2"><Phone className="h-4 w-4" /> +92 3170772520</li>
-                <li className="flex items-center gap-2"><Mail className="h-4 w-4" /> mehartouheed2@gmail.com</li>
-                <li className="flex items-center gap-2"><MapPin className="h-4 w-4" /> Gujrat, Pakistan</li>
+                <li className="flex items-center gap-2"><Phone className="h-4 w-4" /> <a href="tel:+923170772520" className="hover:text-foreground">+92 317 0772520</a></li>
+                <li className="flex items-center gap-2"><Mail className="h-4 w-4" /> <a href="mailto:mehartouheed2@gmail.com" className="hover:text-foreground">mehartouheed2@gmail.com</a></li>
+                <li className="flex items-center gap-2"><MapPin className="h-4 w-4" /> Gujrat, Punjab, Pakistan</li>
               </ul>
               <div className="mt-4 flex gap-2">
                 <a href="https://github.com/mrtouheed/" aria-label="GitHub" className="glass grid h-9 w-9 place-items-center rounded-lg hover:text-primary-foreground hover:gradient-bg"><Github className="h-4 w-4" /></a>
@@ -434,7 +438,7 @@ function Portfolio() {
             </div>
           </div>
           <div className="mt-12 flex flex-col items-center justify-center gap-3 border-t border-white/5 pt-6 text-xs text-muted-foreground sm:flex-row">
-            <p>© 2026 Touheed Dev. All rights reserved.</p>
+            <p>© 2026 Touheed Amjad. All rights reserved.</p>
             {/* <p>Crafted with care in Lahore.</p> */}
           </div>
         </div>

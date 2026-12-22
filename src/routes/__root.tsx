@@ -79,13 +79,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {    name: "google-site-verification", content: "gJD_4NZRWVB4JkLjSWv_24MYAhru7w39wshrxLSUEB0", },
       { name: "robots", content: "index, follow", },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: " Touheed Dev | Senior WordPress & WooCommerce Developer (Freelance)" },
-      { name: "description", content: " Need a fast, secure website? Touheed Dev is a Senior WordPress & WooCommerce Specialist offering custom themes, speed tuning, and security. Hire today!" },
-      { name: "author", content: " Touheed" },
-      { property: "og:title", content: " Touheed Dev | Senior WordPress & WooCommerce Developer (Freelance)" },
-      { property: "og:description", content: "Fast, secure & SEO-optimized WordPress websites. Elementor, WooCommerce, custom themes & plugins." },
+      { title: "Touheed Amjad | WordPress Developer & SEO Expert in Pakistan" },
+      { name: "description", content: "Touheed Amjad is a WordPress Developer & SEO Expert in Gujrat, Pakistan with 4+ years of experience in WooCommerce, Elementor, technical SEO and speed optimization." },
+      { name: "author", content: "Touheed Amjad" },
+      { name: "keywords", content: "WordPress Developer Pakistan, WooCommerce Developer, Elementor Expert, WordPress SEO, Technical SEO, Website Speed Optimization, Touheed Amjad" },
+      { property: "og:title", content: "Touheed Amjad | WordPress Developer & SEO Expert in Pakistan" },
+      { property: "og:description", content: "WordPress Developer & SEO Expert with 4+ years of experience in WooCommerce, Elementor, custom themes and plugins, technical SEO and speed optimization." },
+      { property: "og:url", content: "https://touheed-dev-portfolio.vercel.app/" },
+      { property: "og:image", content: "https://touheed-dev-portfolio.vercel.app/og-image.jpg" },
+      { property: "og:site_name", content: "Touheed Amjad" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Touheed Amjad | WordPress Developer & SEO Expert in Pakistan" },
+      { name: "twitter:description", content: "WordPress Developer & SEO Expert with 4+ years of experience in WooCommerce, Elementor, technical SEO and speed optimization." },
+      { name: "twitter:image", content: "https://touheed-dev-portfolio.vercel.app/og-image.jpg" },
     ],
     links: [
 
@@ -108,6 +115,41 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang="en">
       <head>
         <HeadContent />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Person",
+              name: "Touheed Amjad",
+              jobTitle: "WordPress Developer & SEO Expert",
+              url: "https://touheed-dev-portfolio.vercel.app/",
+              email: "mehartouheed2@gmail.com",
+              telephone: "+92 317 0772520",
+              address: {
+                "@type": "PostalAddress",
+                addressLocality: "Gujrat",
+                addressRegion: "Punjab",
+                addressCountry: "PK",
+              },
+              sameAs: [
+                "https://www.linkedin.com/in/touheed-wordpress-expert/",
+                "https://github.com/mrtouheed",
+              ],
+              knowsAbout: [
+                "WordPress",
+                "WooCommerce",
+                "Elementor",
+                "Custom Themes & Plugins",
+                "Technical SEO",
+                "On-Page SEO",
+                "Website Speed Optimization",
+                "PHP",
+                "MySQL",
+              ],
+            }),
+          }}
+        />
       </head>
       <body>
         {children}
